@@ -1,0 +1,247 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>计算机｜数学｜AI｜金融｜辅导｜代写</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        .profile-gradient {
+            background: linear-gradient(135deg, #6B73FF 0%, #000DFF 100%);
+        }
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+        }
+        .qrcode-pulse {
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(74, 144, 226, 0.7); }
+            70% { box-shadow: 0 0 0 10px rgba(74, 144, 226, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(74, 144, 226, 0); }
+        }
+        .lang-btn.active {
+            background-color: #3B82F6;
+            color: white;
+        }
+        [lang="en"] { display: none; }
+    </style>
+</head>
+<body class="font-sans bg-gray-50">
+    <!-- 导航栏 -->
+    <nav class="bg-white shadow-sm sticky top-0 z-10">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center space-x-2">
+                    <i class="fas fa-laptop-code text-2xl text-blue-600"></i>
+                    <span class="text-xl font-bold text-gray-800" data-i18n="title">留学生CS｜数学｜AI｜金融｜辅导｜代写</span>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#about" class="text-gray-700 hover:text-blue-600 font-medium" data-i18n="nav_about">个人简介</a>
+                    <a href="#services" class="text-gray-700 hover:text-blue-600 font-medium" data-i18n="nav_services">课程辅导</a>
+                    <a href="#contact" class="text-gray-700 hover:text-blue-600 font-medium" data-i18n="nav_contact">联系方式</a>
+                    <div class="flex items-center space-x-2 ml-4">
+                        <button id="langZh" class="lang-btn px-3 py-1 rounded-md text-sm font-medium active">中文</button>
+                        <button id="langEn" class="lang-btn px-3 py-1 rounded-md text-sm font-medium bg-gray-200">EN</button>
+                    </div>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <div class="flex items-center space-x-2 mr-4">
+                        <button id="langZhMobile" class="lang-btn px-2 py-1 rounded-md text-xs font-medium active">中</button>
+                        <button id="langEnMobile" class="lang-btn px-2 py-1 rounded-md text-xs font-medium bg-gray-200">EN</button>
+                    </div>
+                    <button id="menuBtn" class="text-gray-700 focus:outline-none">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+            <!-- 移动端菜单 -->
+            <div id="mobileMenu" class="hidden md:hidden bg-white py-2 px-4 shadow-md">
+                <a href="#about" class="block py-2 text-gray-700 hover:text-blue-600" data-i18n="nav_about">个人简介</a>
+                <a href="#services" class="block py-2 text-gray-700 hover:text-blue-600" data-i18n="nav_services">课程辅导</a>
+                <a href="#contact" class="block py-2 text-gray-700 hover:text-blue-600" data-i18n="nav_contact">联系方式</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 个人简介 -->
+    <section id="about" class="py-16 bg-white">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/3 mb-8 md:mb-0 flex justify-center">
+                    <div class="profile-gradient rounded-full p-1 shadow-xl">
+                        <img src="Robin.jpg" alt="张老师个人照片" 
+                             class="rounded-full w-48 h-48 object-cover border-4 border-white">
+                    </div>
+                </div>
+                <div class="md:w-2/3 md:pl-12">
+                    <h2 class="text-3xl font-bold text-gray-800 mb-6" data-i18n="about_title">个人简介</h2>
+                    <div class="prose max-w-none text-gray-600">
+                        <p>我本科、硕士均毕业于南京大学，先后在<font color="red"><b>华为、Momenta</b></font color="red">任职算法工程师。深入研究AI领域（强化学习/深度学习/机器学习）、
+                            操作系统、网络安全领域，在阿里天池、Kaggle等竞赛中拿过不错的成绩。当然只在奖金较少的赛事中拿过<font color="red"><b>冠军</b></font>🥺。    
+                        </p>
+                        <br>
+                        <p><b>🙋🏻‍♀️为什么要做这件事？</b></p>
+
+                        <p>起源：大四时，一位老乡学长因为临时有事，找我帮忙完成一位留学生的project。自此跨入了这一行，对于当时的我来说，赚到了第一笔颇为丰厚的报酬。
+                        由于当时已保研，时间较为宽裕，在中介那接了很多单，基本上做过计算机和数学各个学科的内容，如今已有9年。中间有一次，在和某位学生沟通时发现，中介吃相过于难看，几乎拿走了费用的60%。自那以后，我就靠
+                        学生之间的相互推荐，以及在平台上开店揽客。在我这里，价格友善，能提供很好的服务。当然你想要更好的服务，保一个高分，也需要付出更多money。
+                        </p>
+                        <p>➡️ 小h书和某鱼的ID均是：<font color="red">Eric留学辅导工作室</font color="red"></p>
+                        
+                        <br>
+                        <p><b>💰收费模式</b></p>
+                        新客户第一次来，收200定金，开始干活，所有东西交付后，您自个看完确认无误后，再支付尾款。后续再来，无须定金，拿到东西后，再支付尾款。所以，您不用担心有雷区。讲课的也是类似。
+                        <div class="flex flex-wrap gap-2 mt-6">
+                            <span class="bg-purple-100 text-purple-800 px-3 py-1 rounded-full text-sm font-medium" data-i18n="tag3">Programming python/R/C++</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm font-medium" data-i18n="tag1">数据结构与算法设计</span>
+                            <span class="bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm font-medium" data-i18n="tag2">Machine learning/Deep Learning/Data Mining</span>
+                            <span class="bg-purple-100 text-purple-800 px-3 py-1 rounded-full text-sm font-medium" data-i18n="tag2">NLP/CV</span>
+                            <span class="bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm font-medium" data-i18n="tag2">Calculus/Linear Algebra/Probability/Statistics</span>
+                        </div>
+
+                        <br>
+                        <p><b>✊我能保证什么？</b></p>
+                        这个话题一直是这个行业内的痛点。毕竟网缘一线牵，吹牛不上税。这里我能想到的是用一些制度性的方法来解决：
+                        <ol>
+                            <li><p><font color="red">绝对原创</font color="red">：这个可以用Turnitin等工具查重，不合格，分文不收</p></li>
+                            <li><p><font color="red">风格模式</font color="red">：这个我每次都会问你要lecture等材料过一遍，不会天马行空随便写</p></li>
+                            <li><p><font color="red">会否外包</font color="red">：这个我能说的是，不懂的领域我不会外包，一旦外包，我会最后把关。</p></li>
+                        </ol>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 课程辅导 -->
+    <section id="services" class="py-16 bg-gray-50">
+
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center text-gray-800 mb-12" data-i18n="services_title">课程辅导</h2>
+            <div class="mt-12 bg-white rounded-xl shadow-md overflow-hidden">
+                <div class="p-8">
+                    <h3 class="text-xl font-bold mb-4 text-gray-800" data-i18n="features_title">辅导科目</h3>
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div class="flex items-start">
+                            <div class="bg-blue-100 p-3 rounded-full mr-4">
+                                <i class="fas fa-user-graduate text-blue-600 text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800 mb-2" data-i18n="feature1_title">CS</h4>
+                                <p class="text-gray-600" data-i18n="feature1_desc">Programming Language(C/C++/Python/R/Java), Data Structure, Algorithm Analysis etc</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="bg-green-100 p-3 rounded-full mr-4">
+                                <i class="fas fa-laptop-code text-green-600 text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800 mb-2" data-i18n="feature2_title">AI</h4>
+                                <p class="text-gray-600" data-i18n="feature2_desc">Machine Learning, Deep Learning, Data Mining, Natural Languare Processing, Computer Vision</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="bg-purple-100 p-3 rounded-full mr-4">
+                                <i class="fas fa-clock text-purple-600 text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800 mb-2" data-i18n="feature3_title">Math</h4>
+                                <p class="text-gray-600" data-i18n="feature3_desc">Calculus,Linear Algebra, Probability, Statistics, Optimization,Numerical Analysis etc</p>
+                            </div>
+                        </div>
+                    
+                        <div class="flex items-start">
+                            <div class="bg-yellow-100 p-3 rounded-full mr-4">
+                                <i class="fas fa-file-alt text-yellow-600 text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800 mb-2" data-i18n="feature4_title">Finance</h4>
+                                <p class="text-gray-600" data-i18n="feature4_desc">Financial Modeling, Quantitative Finance, Investments & Asset Management etc</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <br>
+
+            <div class="grid md:grid-cols-1 lg:grid-cols-3 gap-8">
+                <!-- 课程1 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden card-hover">
+                    <img src="comment.jpg">
+                    
+                </div>
+                
+                <!-- 课程2 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden card-hover">
+                    <img src="comment3.png">
+                </div>
+                
+                <!-- 课程3 -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden card-hover">
+                    <div class="bg-white rounded-xl shadow-md overflow-hidden card-hover">
+                    <img src="comment2.jpg">
+                </div>
+                </div>
+            </div>
+            
+            
+        </div>
+    </section>
+
+
+
+
+    <!-- 联系方式 -->
+    <section id="contact" class="py-16 bg-white">
+        <div class="max-w-6xl mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center text-gray-800 mb-12" data-i18n="contact_title">联系方式</h2>
+            
+            <div class="flex flex-col md:flex-row justify-center items-center gap-12">
+                <div class="bg-gray-50 p-8 rounded-xl shadow-sm max-w-md w-full">
+                    <h3 class="text-xl font-semibold mb-6 text-gray-800" data-i18n="contact_ways">咨询方式</h3>
+                    <ul class="space-y-4">
+                        
+                        
+                        <li class="flex items-start">
+                            <div class="bg-purple-100 p-2 rounded-full mr-4">
+                                <i class="fab fa-weixin text-purple-600"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-medium text-gray-800" data-i18n="contact_wechat">微信(WeChat)咨询</h4>
+                                <p class="text-gray-600" data-i18n="contact_scan">扫描右侧二维码添加微信</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="text-center">
+                    <div class="bg-white p-4 rounded-lg shadow-lg inline-block qrcode-pulse">
+                        <img src="wechatcode.jpg" alt="微信二维码" class="w-60 h-72">
+                        <p class="mt-2 text-sm text-gray-600" data-i18n="qrcode_text">微信扫码添加好友</p>
+                    </div>
+                    <p class="mt-4 text-gray-500 max-w-xs" data-i18n="contact_note">添加时请备注”代写“或“辅导”</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="max-w-6xl mx-auto px-6 text-center">
+            <div class="flex justify-center space-x-6 mb-6">
+                <a href="#" class="text-gray-300 hover:text-white">
+                    <i class="fab fa-github text-xl"></i>
+                </a>
+                <a href="#" class="text-gray-300 hover:text-white">
+                    <i class="fab fa-linkedin text-xl"></i>
+                </a>
+                
